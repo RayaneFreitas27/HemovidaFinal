@@ -1,0 +1,279 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.titulo{
+    text-align: center;
+}
+.menu img {
+    width: 150px;
+    height: 150px;
+    display: block;
+    margin: 0;
+    padding: 0;
+    /*!*vertical-align: middle; / opcional, ajuda no alinhamento com o menu *!  */
+}
+
+.menu{
+    display: flex;
+    flex-direction: row;
+}
+
+.abas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #cf1e0e;
+    width: 100%;
+
+
+}
+
+.abas ul li a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-family: "Century Schoolbook";
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    list-style: none;
+    gap: 100px;
+    height: 30px;
+
+}
+
+nav ul li {
+    color: white;
+    font-family: "Gloucester MT Extra Condensed";
+    font-size: 15px;
+}
+
+.container-cards {
+    display: flex;
+    flex-wrap: wrap;        /* permite quebrar linha */
+    gap: 20px;              /* espaço entre os cards */
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* Container dos cards */
+.card-campanha {
+    width: 350px;
+    margin: 30px auto;
+    padding: 25px;
+    border: 2px solid #e63946;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    text-align: left;
+    font-family: Arial, sans-serif;
+}
+
+/* Título */
+.titulo-campanha {
+    text-align: center;
+    color: #e63946;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* FOTO GRANDE E QUADRADA */
+.card-campanha .foto {
+    width: 220px;
+    height: 220px;
+    display: block;
+    margin: 0 auto 15px auto;
+    object-fit: cover;
+    border: 3px solid #e63946;
+    border-radius: 15px;  /* quadrado com cantos levemente arredondados */
+}
+
+/* Texto */
+.card-campanha p {
+    font-size: 15px;
+    margin: 6px 0;
+    color: #444;
+}
+
+/* Container dos botões */
+.card-campanha .botoes {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+/* Botões IGUAIS */
+.btn,
+.btn-editar {
+    width: 100px;        /* 🔥 TAMANHO IGUAL PARA OS DOIS */
+    padding: 8px 0;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: none;
+    text-align: center;
+}
+
+/* Excluir */
+.btn {
+    background-color: #e63946;
+    color: white;
+}
+
+.btn:hover {
+    background-color: #c62839;
+}
+
+/* Editar */
+.btn-editar {
+    background-color: #fff;
+    color: #e63946;
+    border: 2px solid #e63946;
+}
+
+.btn-editar:hover {
+    background-color: #e63946;
+    color: #fff;
+}
+
+
+/* Responsivo */
+@media (max-width: 480px) {
+    body {
+        padding: 20px;
+    }
+
+    .card-campanha {
+        max-width: 100%;
+    }
+
+    .card-footer {
+        flex-direction: column;
+    }
+
+    .btn-editar,
+    .btn-excluir {
+        width: 100%;
+    }
+}
+
+
+footer {
+    background-color: #000000;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    /*margin-top: 30px;*/
+
+}
+
+footer p {
+    margin: 0;
+    color: #ffffff;
+}
+
+footer nav           {
+    margin-top: 5px;
+}
+
+footer nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer nav a:hover {
+    text-decoration: underline;
+}
+
+footer img{
+    width: 80px;
+    height: 80px;
+}
+
+/* ====== LAYOUT DOS CARDS ====== */
+.tudocampanha {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 colunas */
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+    margin-left: 258px;
+}
+
+.card-campanha {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s;
+}
+
+.card-campanha:hover {
+    transform: scale(1.02);
+}
+
+/* ====== RESPONSIVIDADE ====== */
+@media (max-width: 768px) {
+    .tudocampanha {
+        grid-template-columns: 1fr; /* 1 card por linha no celular */
+    }
+}
+
+.card-campanha img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+}
+
+
+/*.btn-add {*/
+/*    background-color: #d62828; !* vermelho *!*/
+/*    color: white;*/
+/*    padding: 12px 25px;*/
+/*    border: none;*/
+/*    border-radius: 8px;*/
+/*    font-size: 16px;*/
+/*    font-weight: bold;*/
+/*    cursor: pointer;*/
+/*    margin-bottom: 30px;*/
+/*    text-decoration: none;*/
+/*    width: 100px;*/
+
+/*}*/
+
+/* ====== CENTRALIZAR O BOTÃO NO MEIO ====== */
+.botao-centro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+ .btn-add {
+    background-color: #d62828;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.botao-centro .btn-add:hover {
+    background-color: #b91d1d;
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href='{{ url_for('static', filename='css/cadastroCampanhas.css') }}'>
+    <title>{{ Titulo }}</title>
+</head>
+<body>
+<header class="menu">
+    <a href="/"><img class="logo" src="{{ url_for('static', filename='img/logo.png') }}"></a>
+    <nav class="abas">
+         <ul>
+      <li><a href="/ondedoar"> Onde Doar</a></li>
+      <li><a href="/comodoar">Como Doar</a></li>
+      <li><a href="/quempodedoar">Quem Pode Doar</a></li>
+      <li><a href="/hemocentros">Hemocentros Próximos</a></li>
+      <li><a href="/campanhas">Campanhas</a></li>
+      <li><a href="/ultimadoacao">Última Doação</a></li>
+
+    </ul>
+    </nav>
+</header>
+<div class="usuario-card" >
+    <div class="page-header">
+        <h1>Cadastro de Campanhas DO MORELLI</h1>
+    </div>
+    <form action="/cadastroCampanhas" method="POST" enctype="multipart/form-data">
+
+        <fieldset>
+            <div class="form-group">
+                <label for="Nome"> Nome da Campanha: </label>
+                <input type="text" name="Nome" id="Nome" required >
+            </div>
+            <div class="form-group">
+                <label for ="DataInicio">Data de Início: </label>
+                <input type="date" name="DataInicio" id ="DataInicio" required>
+            </div>
+            <div class="form-group">
+                <label for ="DataTermino">Data de Término: </label>
+                <input type="date" name="DataTermino" id ="DataTermino" required>
+            </div>
+            <div class="form-group">
+                <label for="local"> Local do Evento: </label>
+                <input type="text" name="local" id="local" required >
+            </div>
+            <div class="form-group">
+                <label for="quantidade"> Quantidade de Doadores Esperados: </label>
+                <input type="text" name="quantidade" id="quantidade" required >
+            </div>
+            <div class="form-group">
+                <label for="observacoes"> Observações: </label>
+                <input type="text" name="observacoes" id="observacoes" required >
+            </div>
+
+            <div class="form-group">
+            <label for="foto">Foto:</label>
+           <input type="file" id="foto" name="foto" accept="image/*">
+          </div>
+
+            <button type="submit" class="botao">Adicionar</button>
+        </fieldset>
+
+
+    </form>
+</div>
+
+<footer>
+    <p>© 2025 HemoVida. Todos os direitos reservados</p>
+    <nav>
+        <a href="#">Privacidade</a>
+        <a href="#">Termos</a>
+        <a href="#">Contato</a>
+    </nav>
+
+    <div class="social">
+       <a href="#"><img src="{{ url_for('static', filename='img/facebook.png') }}" alt="Facebook"></a>
+      <a href="#"><img src="{{ url_for('static', filename='img/X.png') }}" alt="X"></a>
+      <a href="#"><img src="{{ url_for('static', filename='img/insta.png') }}" alt="Instagram"></a>
+    </div>
+</footer>
+
+</body>
+</html>

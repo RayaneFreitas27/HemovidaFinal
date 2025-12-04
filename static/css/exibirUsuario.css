@@ -1,0 +1,77 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.titulo{
+    text-align: center;
+}
+.menu img {
+    width: 150px;
+    height: 150px;
+    display: block;
+    margin: 0;
+    padding: 0;
+    /*!*vertical-align: middle; / opcional, ajuda no alinhamento com o menu *!  */
+}
+
+.menu{
+    display: flex;
+    flex-direction: row;
+}
+
+.abas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #cf1e0e;
+    width: 100%;
+
+
+}
+
+.abas ul li a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-family: "Century Schoolbook";
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    list-style: none;
+    gap: 100px;
+    height: 30px;
+
+}
+
+nav ul li {
+    color: white;
+    font-family: "Gloucester MT Extra Condensed";
+    font-size: 15px;
+}
+
+
+.card-campanha {
+    width: 300px;
+    max-width: 420px;
+    background: #ffffff;
+    border: 3px solid #d50e0a;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-campanha:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
+}
+
+/* Cabeçalho */
+.card-header {
+    background: linear-gradient(90deg, #d50e0a, #b50b08);
+    color: #ffffff;
+    padding: 20px 18px;
+}

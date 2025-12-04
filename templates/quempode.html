@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Doador</title>
+    <link rel="stylesheet" href='{{ url_for('static', filename='css/quempode.css') }}'>
+
+</head>
+<body>
+<header class="menu">
+  <a href="/"><img class="logo" src='{{ url_for('static', filename='img/logo.png') }}'></a>
+  <nav class="abas">
+    <ul>
+      <li><a href="/ondedoar"> Onde Doar</a></li>
+      <li><a href="/comodoar">Como Doar</a></li>
+      <li><a href="/quempodedoar">Quem Pode Doar</a></li>
+      <li><a href="/hemocentros">Hemocentros Próximos</a></li>
+      <li><a href="/campanhas">Campanhas</a></li>
+      <li><a href="/ultimadoacao">Última Doação</a></li>
+
+    </ul>
+  </nav>
+</header>
+<title>Quem Pode Doar</title>
+<section class="tudo">
+  <div class="container">
+    <img class="banner" src='{{ url_for('static', filename='img/banner3.png') }}'>
+  </div>
+</section>
+<section class="container1">
+  <h2>Quem Pode Doar</h2>
+  <div class="cards">
+    <div class="card">
+      <img src='{{ url_for('static', filename='img/pessoasaudavel.webp') }}'>
+      <h3>Pessoas saudáveis</h3>
+      <p>Idade entre 16 e 69 anos, com peso acima de 50kg e boa saúde geral.</p>
+    </div>
+    <div class="card">
+      <img src='{{ url_for('static', filename='img/saudavel.webp') }}'>
+      <h3>Boa alimentação</h3>
+      <p>Não estar em jejum, evitando consumir álcool nas últimas 12 horas.</p>
+    </div>
+    <div class="card">
+      <img src='{{ url_for('static', filename='img/historicodesaude.webp') }}'>
+      <h3>Histórico de saúde</h3>
+      <p>Sem doenças infecciosas recentes e com condições médicas estáveis.</p>
+    </div>
+  </div>
+</section>
+
+<section class="container1">
+  <h2>Quem Não Pode Doar</h2>
+  <div class="cards">
+    <div class="card">
+      <img src='{{ url_for('static', filename='img/doenca.webp') }}'>
+      <h3>Doenças infecciosas</h3>
+      <p>Pessoas com HIV, hepatite ou outras doenças transmissíveis pelo sangue.</p>
+    </div>
+    <div class="card">
+      <img src='{{ url_for('static', filename='img/tatuagem.webp') }}'>
+      <h3>Recém-tatuados ou piercings</h3>
+      <p>Quem fez tatuagem ou piercing nos últimos 12 meses, sem liberação médica.</p>
+    </div>
+    <div class="card">
+      <img src='{{ url_for('static', filename='img/gravidez.webp') }}'>
+      <h3>Gravidez e amamentação</h3>
+      <p>Mulheres grávidas ou amamentando não podem doar sangue nesse período.</p>
+    </div>
+  </div>
+  <div class="linha-meio">
+    <span>Quando posso doar de novo?</span>
+  </div>
+  <section class="mulhome">
+    <div class="dois">
+      <img src='{{ url_for('static', filename='img/homem.webp') }}'>
+      <div class="info">
+        <h3>Homem</h3>
+        <p>O homem pode doar sangue a cada dois meses, com um máximo de quatro doações por ano.</p>
+      </div>
+    </div>
+
+    <div class="dois">
+      <img src='{{ url_for('static', filename='img/mulher.webp') }}'>
+      <div class="info">
+        <h3>Mulher</h3>
+        <p>A mulher pode doar sangue a cada três meses, com um máximo de três doações por ano.</p>
+      </div>
+    </div>
+  </section>
+</section>
+
+<footer>
+  <p>© 2025 HemoVida. Todos os direitos reservados</p>
+  <nav>
+    <a href="#">Privacidade</a>
+    <a href="#">Termos</a>
+    <a href="#">Contato</a>
+  </nav>
+
+  <div class="social">
+    <a href="#"><img src='{{ url_for('static', filename='img/facebook.png') }}'></a>
+    <a href="#"><img src='{{ url_for('static', filename='img/X.png') }}'></a>
+    <a href="#"><img src='{{ url_for('static', filename='img/insta.png') }}'></a>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href='{{ url_for('static', filename='css/campanhas.css') }}'>
+    <title>Campanhas</title>
+</head>
+<body>
+
+<header class="menu">
+    <a href="/"><img class="logo" src="{{ url_for('static', filename='img/logo.png') }}"></a>
+    <nav class="abas">
+        <ul>
+      <li><a href="/ondedoar"> Onde Doar</a></li>
+      <li><a href="/comodoar">Como Doar</a></li>
+      <li><a href="/quempodedoar">Quem Pode Doar</a></li>
+      <li><a href="/hemocentros">Hemocentros Próximos</a></li>
+      <li><a href="/campanhas">Campanhas</a></li>
+      <li><a href="/ultimadoacao">Última Doação</a></li>
+
+    </ul>
+    </nav>
+</header>
+<div class="botao-centro">
+    <a href="/cadastroCampanhas" class="btn-add">Adicionar Nova Campanha</a>
+</div>
+<div class="container">
+
+
+    <h2 class="titulo">Campanhas</h2>
+
+</div>
+
+<div class="container-cards">
+
+   {% for campanhas in ListaCampanhas %}
+        <div class="card-campanha">
+            <h2 class="titulo-campanha">{{campanhas[1]}}</h2>
+             <img class='foto' src="/foto/{{ campanhas[0] }}">
+            <p>ID: {{ campanhas[0] }}</p>
+            <p>Nome : {{ campanhas[1] }}</p>
+            <p>Data de Início: {{ campanhas[2] }} </p>
+            <p>Data de Término: {{ campanhas[3] }} </p>
+            <p>Local do Evento: {{ campanhas[4] }} </p>
+            <p>Quantidade de Doadores Esperados: {{ campanhas[5] }} </p>
+            <p>Observações: {{ campanhas[6] }} </p>
+
+
+
+            <br>
+            <form action="/campanhas/excluir/{{ campanhas[0] }}" method="post" style="display:inline;">
+    <button type="submit" class="btn-editar">Excluir</button>
+            </form>
+            <a href="/campanhas/editar/{{ campanhas[0] }}" class="btn-editar">Editar</a>
+        </div>
+    {%endfor%}
+</div>
+<footer>
+    <p>© 2025 HemoVida. Todos os direitos reservados</p>
+    <nav>
+        <a href="#">Privacidade</a>
+        <a href="#">Termos</a>
+        <a href="#">Contato</a>
+    </nav>
+
+    <div class="social">
+        <a href="#"><img src="{{ url_for('static', filename='img/facebook.png') }}" alt="Facebook"></a>
+        <a href="#"><img src="{{ url_for('static', filename='img/X.png') }}" alt="X"></a>
+        <a href="#"><img src="{{ url_for('static', filename='img/insta.png') }}" alt="Instagram"></a>
+    </div>
+</footer>
+</body>
+</html>

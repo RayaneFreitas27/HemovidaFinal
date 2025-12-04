@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HemoVida</title>
+  <link rel="stylesheet" href='{{ url_for('static', filename='css/hemocentros.css') }}'>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+</head>
+<body>
+<header class="menu">
+  <a href="/"><img class="logo" src='{{ url_for('static', filename='img/logo.png') }}'></a>
+  <nav class="abas">
+   <ul>
+      <li><a href="/ondedoar"> Onde Doar</a></li>
+      <li><a href="/comodoar">Como Doar</a></li>
+      <li><a href="/quempodedoar">Quem Pode Doar</a></li>
+      <li><a href="/hemocentros">Hemocentros Próximos</a></li>
+      <li><a href="/campanhas">Campanhas</a></li>
+      <li><a href="/ultimadoacao">Última Doação</a></li>
+
+    </ul>
+  </nav>
+</header>
+
+<h2>Mapa de Hemocentros</h2>
+<div id="map"></div>
+
+
+
+<footer>
+  <p>© 2025 HemoVida. Todos os direitos reservados</p>
+  <nav>
+    <a href="#">Privacidade</a>
+    <a href="#">Termos</a>
+    <a href="#">Contato</a>
+  </nav>
+
+  <div class="social">
+    <a href="#"><img src='{{ url_for('static', filename='img/facebook.png') }}'></a>
+    <a href="#"><img src='{{ url_for('static', filename='img/X.png') }}'></a>
+    <a href="#"><img src='{{ url_for('static', filename='img/insta.png') }}'></a>
+  </div>
+</footer>
+
+<!-- JS do Leaflet -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<!-- Seu JS -->
+<script src="../static/script.js"></script>
+
+</body>
+</html>
+
+

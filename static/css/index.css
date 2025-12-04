@@ -1,0 +1,317 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.menu img {
+    width: 150px;
+    height: 150px;
+    display: block;
+  margin: 0;
+  padding: 0;
+  /*!*vertical-align: middle; / opcional, ajuda no alinhamento com o menu *!  */
+}
+
+.menu{
+    display: flex;
+    flex-direction: row;
+}
+
+.abas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #cf1e0e;
+    width: 100%;
+
+
+}
+
+.abas ul li a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-family: "Century Schoolbook";
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    list-style: none;
+    gap: 100px;
+    height: 30px;
+
+}
+
+nav ul li {
+    color: white;
+    font-family: "Gloucester MT Extra Condensed";
+    font-size: 15px;
+}
+
+.banner  {
+    width: 100%;
+}
+
+
+
+.importancia{
+    display: flex;
+    flex-direction: row;
+    gap: 133px;
+    margin-top: 150px;
+    margin-right: 134px;
+
+}
+
+.importancia h1{
+    text-align: center;
+    font-family: "Bodoni MT Black";
+}
+
+
+.importancia img{
+    width: 640px;
+    height: 316px;
+    margin-left: 142px;
+}
+
+.junto p{
+    font-size: 26px;
+    text-align: justify;
+    font-family: "Century Schoolbook"
+
+}
+
+.video h1{
+    text-align: center;
+    font-family: "Bodoni MT Black";
+    margin-top: 50px;
+
+}
+
+.videoo{
+    margin-left: 455px;
+    margin-top: 30px;
+}
+
+.depoimentos {
+    background-color: #c40000; /* vermelho */
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 50px;
+}
+
+.depoimentos h2 {
+    margin-bottom: 30px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Container dos cards */
+.tudofeed {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  padding: 40px 20px;
+}
+
+/* Container que organiza os cards em grade */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+}
+
+/* Estilo do card individual */
+.card {
+  background-color: #fff; /* fundo branco */
+  border: 2px solid #c1121f; /* borda vermelha */
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  min-height: 180px;
+  padding: 20px;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Efeito ao passar o mouse */
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(193, 18, 31, 0.3);
+  border-color: #e01e37;
+}
+
+/* Título do card (nome do usuário) */
+.card h2 {
+  color: #c1121f; /* vermelho */
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #c1121f;
+  padding-bottom: 6px;
+  text-align: center;
+}
+
+/* Texto da mensagem e outros conteúdos */
+.card p {
+  color: #000; /* texto preto */
+  font-size: 16px;
+  line-height: 1.4;
+  margin: 5px 0;
+}
+
+/* Botão de excluir dentro do card */
+.btn-excluir {
+  background-color: #c1121f;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  align-self: flex-end;
+}
+
+.btn-excluir:hover {
+  background-color: #e01e37;
+  transform: scale(1.05);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+footer {
+    background-color: #000000;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    /*margin-top: 30px;*/
+
+}
+
+footer p {
+    margin: 0;
+    color: #ffffff;
+}
+
+footer nav           {
+    margin-top: 5px;
+}
+
+footer nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer nav a:hover {
+    text-decoration: underline;
+}
+
+footer img{
+    width: 80px;
+    height: 80px;
+}
+
+.tudofeed{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.botaoo{
+    background-color: #FFFFFF;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 28px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+    margin-top: 65px;
+
+}
+
+.botaoo:hover {
+    background: linear-gradient(90deg, #b6adad, #a59b9a);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+}
+
+
+.botaoo:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+.botao {
+    text-decoration: none;
+    color: #111111;
+    font-size: 20px;
+    text-align: center;
+
+}
+
+
+/* Botão principal de deixar comentário */
+.btn {
+  display: inline-block;
+  background-color: #fff;           /* fundo branco */
+  color: #000;                      /* texto preto */
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 28px;
+  border: 2px solid #c1121f;        /* borda vermelha para combinar com o tema */
+  border-radius: 10px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Efeito ao passar o mouse */
+.btn:hover {
+
+  box-shadow: 0 6px 16px rgba(193, 18, 31, 0.4);
+  transform: translateY(-3px);
+}
+
+/* Efeito ao clicar */
+.btn:active {
+  transform: scale(0.97);
+}
+
+
+/* Versão clara (botão branco com texto vermelho) */
+.btn-outline {
+  background-color: #fff;
+  color: #c1121f;
+  border: 2px solid #000000;
+  box-shadow: none;
+}
+
+.btn-outline:hover {
+  background-color: #000000;
+  color: #fff;
+  box-shadow: 0 6px 16px rgba(193, 18, 31, 0.4);
+}

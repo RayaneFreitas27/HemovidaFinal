@@ -1,0 +1,194 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.menu img{
+    width: 150px;
+    height: 150px;
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
+.menu{
+    display: flex;
+    flex-direction: row;
+}
+
+.abas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #cf1e0e;
+    width: 100%;
+
+
+}
+
+.abas ul li a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-family: "Century Schoolbook";
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    list-style: none;
+    gap: 100px;
+    height: 30px;
+
+}
+
+nav ul li {
+    color: white;
+    font-family: "Gloucester MT Extra Condensed";
+    font-size: 15px;
+}
+
+.banner {
+    width: 100%;
+    height: 500px;
+}
+
+.locais {
+    margin: 60px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.galeria {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 50px;
+    width: 1200px;
+    height: 500px;
+    margin-left: 150px;
+}
+
+.galeria img {
+    width: 45%;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+}
+
+.texto-doacao {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.card-texto {
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    max-width: 800px;
+    padding: 30px;
+    text-align: justify;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #333;
+    transition: transform 0.3s ease;
+}
+
+.card-texto:hover {
+    transform: translateY(-5px);
+}
+
+.card-texto p {
+    margin-bottom: 18px;
+}
+
+.card-texto p:last-child {
+    margin-bottom: 25px;
+}
+
+
+.linha {
+    height: 2px;
+    background: linear-gradient(to right, transparent, #b30000, transparent);
+    margin: 25px 0;
+}
+
+
+.cta {
+    text-align: center;
+}
+
+.cta h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #b30000;
+}
+
+.btn-doar {
+    display: inline-block;
+    background: #b30000;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.btn-doar:hover {
+    background: #ff0000;
+    transform: scale(1.05);
+}
+
+
+footer {
+    background-color: #000000;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    /*margin-top: 30px;*/
+
+}
+
+footer p {
+    margin: 0;
+    color: #ffffff;
+}
+
+footer nav           {
+    margin-top: 5px;
+}
+
+footer nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer nav a:hover {
+    text-decoration: underline;
+}
+
+footer img{
+    width: 80px;
+    height: 80px;
+}
+footer .social img:hover {
+    transform: scale(1.2);
+}
+
+.lo{
+    color: #c62828;
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+}
+footer img{
+    width: 80px;
+    height: 80px;
+}

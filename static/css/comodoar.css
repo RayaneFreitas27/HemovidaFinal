@@ -1,0 +1,257 @@
+.menu img {
+    width: 150px;
+    height: 150px;
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
+.menu{
+    display: flex;
+    flex-direction: row;
+}
+
+.abas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #cf1e0e;
+    width: 100%;
+
+
+}
+
+.abas ul li a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-family: "Century Schoolbook";
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    list-style: none;
+    gap: 100px;
+    height: 30px;
+
+}
+
+nav ul li {
+    color: white;
+    font-family: "Gloucester MT Extra Condensed";
+    font-size: 15px;
+}
+
+.banner2  {
+    width: 100%;
+}
+
+texto2{
+    font-size: 20px;
+    font-family: "Century Schoolbook";
+
+}
+
+.texto{
+    width: 1000px;
+    text-align: center;
+    margin-left: 228px;
+    margin-top: 40px;
+    text-align: justify;
+}
+
+
+
+.passo {
+    margin-bottom: 40px;
+}
+
+.passo h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-align: center;
+    margin-top: 80px;
+    font-family:"Franklin Gothic Heavy";
+}
+
+.botao {
+    display: inline-block;
+    background: #c40000;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 25px 80px;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: background 0.3s;
+    margin-left: 610px;
+    margin-top: 40px;
+
+}
+
+.botao:hover {
+    background: #a00000;
+}
+
+.perguntas h1{
+    text-align: center;
+    font-family:"Franklin Gothic Heavy" ;
+    margin-top: 60px;
+}
+
+footer {
+    background-color: #000000;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    /*margin-top: 30px;*/
+
+}
+
+footer p {
+    margin: 0;
+    color: #ffffff;
+}
+
+footer nav           {
+    margin-top: 5px;
+}
+
+footer nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer nav a:hover {
+    text-decoration: underline;
+}
+
+.frase{
+    text-align: center;
+    margin-top: 100px;
+    font-family: -apple-system;
+    margin-bottom: 80px;
+}
+
+footer img{
+    width: 80px;
+    height: 80px;
+}
+
+
+
+/* ----- CONTAINER GERAL DOS CARDS ----- */
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* centraliza os cards na tela */
+  gap: 25px;               /* espaço entre cards */
+  margin: 30px auto;
+  max-width: 1200px;       /* largura máxima do container */
+  padding: 0 20px;
+}
+
+/* ----- CARD INDIVIDUAL ----- */
+.card-usuario {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(230, 57, 70, 0.3);
+  border: 2px solid #e63946;
+  width: 320px;             /* largura fixa dos cards */
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  font-family: "Poppins", sans-serif;
+}
+
+.card-usuario:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(230, 57, 70, 0.45);
+}
+
+/* ----- RESTO DO ESTILO (igual ao anterior) ----- */
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-bottom: 2px solid #e63946;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+.user-icon {
+  background-color: #e63946;
+  color: white;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(230, 57, 70, 0.4);
+}
+
+.card-header h2 {
+  font-size: 22px;
+  color: #e63946;
+  margin: 0;
+}
+
+.card-body {
+  color: #333;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.card-body strong {
+  color: #e63946;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.btn.editar {
+  background-color: white;
+  color: #e63946;
+  border: 2px solid #e63946;
+}
+
+.btn.editar:hover {
+  background-color: #e63946;
+  color: white;
+}
+
+.btn.excluir {
+  background-color: #e63946;
+  color: white;
+  border: 2px solid #e63946;
+}
+
+.btn.excluir:hover {
+  background-color: #c1121f;
+  border-color: #c1121f;
+}
+
+/* ----- RESPONSIVO ----- */
+@media (max-width: 768px) {
+  .card-usuario {
+    width: 90%;
+  }
+}
+

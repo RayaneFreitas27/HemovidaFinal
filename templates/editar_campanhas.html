@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Editar campanhas</title>
+    <link rel="stylesheet" href='{{ url_for('static', filename='css/editar_campanhas.css') }}'>
+</head>
+<body>
+<header class="menu">
+  <a href="/"><img class="logo" src='{{ url_for('static', filename='img/logo.png') }}'></a>
+  <nav class="abas">
+    <ul>
+      <li><a href="/ondedoar"> Onde Doar</a></li>
+      <li><a href="/comodoar">Como Doar</a></li>
+      <li><a href="/quempodedoar">Quem Pode Doar</a></li>
+      <li><a href="/hemocentros">Hemocentros Próximos</a></li>
+      <li><a href="/campanhas">Campanhas</a></li>
+      <li><a href="/ultimadoacao">Última Doação</a></li>
+
+    </ul>
+  </nav>
+</header>
+   <div class="campanhas-card">
+      <div class="page-header">
+          <h1>{{ Titulo }}</h1>
+      </div>
+      <form action='/campanhas/editar/{{ campanhas[0] }}' method="post" enctype="multipart/form-data">
+        <fieldset>
+         <div class="form-group">
+      <label for="ID">ID</label>
+      <input type="number" id="id" name="id" class="form-control" value="{{ campanhas[0] }}" readonly>
+    </div>
+            <div class="form-group">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" class="form-control" value="{{ campanhas[1]}}" required>
+          </div>
+             <div class="form-group">
+            <label for="data_inicio">Data de Início:</label>
+            <input type="date" id="data_inicio" name="data_inicio" class="form-control" value="{{ campanhas[2]}}" required>
+          </div>
+              <div class="form-group">
+            <label for="data_termino">Data de Término:</label>
+            <input type="date" id="data_termino" name="data_termino" class="form-control" value="{{ campanhas[3]}}" required>
+          </div>
+            <div class="form-group">
+            <label for="local">Local:</label>
+            <input type="text" id="local" name="local" class="form-control" value="{{ campanhas[4]}}" required>
+          </div>
+            <div class="form-group">
+            <label for="quantidade">Quantidade:</label>
+            <input type="number" id="quantidade" name="quantidade" class="form-control" value="{{ campanhas[5]}}" required>
+          </div>
+             <div class="form-group">
+            <label for="observacoes">Observações:</label>
+            <input type="text" id="observacoes" name="observacoes" class="form-control" value="{{ campanhas[6]}}" required>
+          </div>
+                 <button type="submit" class="btn-salvar">Salvar</button>
+        </fieldset>
+      </form>
+    </div>
+    <br>
+    <div class="campanhas-card">
+     <a href="/">Voltar</a>
+    </div>
+     <div class="campanhas-card">
+     <a href="/deslogar">Deslogar</a>
+    </div>
+
+</body>
+</html>
+

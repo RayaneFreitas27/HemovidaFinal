@@ -1,0 +1,294 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.menu img {
+    width: 150px;
+    height: 150px;
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
+.menu{
+    display: flex;
+    flex-direction: row;
+}
+
+.abas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #cf1e0e;
+    width: 100%;
+
+
+}
+
+.abas ul li a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-family: "Century Schoolbook";
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    list-style: none;
+    gap: 100px;
+    height: 30px;
+
+}
+
+nav ul li {
+    color: white;
+    font-family: "Gloucester MT Extra Condensed";
+    font-size: 15px;
+}
+/*}align-items: center;*/
+/*    background-color: #cf1e0e;*/
+/*    width: 100%;*/
+
+
+/*}*/
+
+/*.abas ul li a {*/
+/*    text-decoration: none;*/
+/*    color: #FFFFFF;*/
+/*    font-family: "Century Schoolbook";*/
+/*}*/
+
+/*nav ul {*/
+/*    display: flex;*/
+/*    flex-direction: row;*/
+/*    justify-content: space-around;*/
+/*    list-style: none;*/
+/*    gap: 86px;*/
+/*    height: 30px;*/
+
+/*}*/
+
+/*nav ul li {*/
+/*    color: white;*/
+/*    font-family: "Gloucester MT Extra Condensed";*/
+/*    font-size: 15px;*/
+/*}*/
+
+/*{*/
+/*    margin: 0;*/
+/*    padding: 0;*/
+/*    box-sizing: border-box;*/
+/*    font-family: 'Arial', sans-serif;*/
+/*}*/
+
+/*body {*/
+/*    background-color: #f4f6f8;*/
+/*    color: #333;*/
+/*}*/
+
+/*header {*/
+/*    background-color: #c62828;*/
+/*    color: white;*/
+/*    padding: 20px 0;*/
+/*}*/
+
+/*header h1 {*/
+/*    text-align: center;*/
+/*    margin-bottom: 10px;*/
+/*}*/
+
+/*header nav {*/
+/*    text-align: center;*/
+/*}*/
+
+/*header nav a {*/
+/*    color: white;*/
+/*    text-decoration: none;*/
+/*    margin: 0 15px;*/
+/*    font-weight: bold;*/
+/*    transition: color 0.3s;*/
+/*}*/
+
+/*header nav a:hover,*/
+/*header nav a.active {*/
+/*    color: #ffcccb;*/
+/*}*/
+
+.tudo {
+    width: 100%;
+}
+
+.tudo h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.tudo p {
+    font-size: 1.2rem;
+}
+
+.banner {
+    width: 100%;
+    height: 500px;
+
+}
+
+section h2 {
+    text-align: center;
+    margin: 40px 0 20px;
+    color: #c62828;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    width: 300px;
+    text-align: center;
+    padding: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #c62828;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+footer {
+    background-color: #000000;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    margin-top: 30px;
+
+}
+
+footer p {
+    margin: 0;
+    color: #ffffff;
+}
+
+footer nav           {
+    margin-top: 5px;
+}
+
+footer nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer nav a:hover {
+    text-decoration: underline;
+}
+
+footer img{
+    width: 80px;
+    height: 80px;
+}
+
+
+.container1{
+    font-size: 20px;
+}
+
+.linha-meio {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.linha-meio span {
+    display: inline-block;
+    padding: 0 15px;
+    font-size: 29px;
+    font-weight: bold;
+    color: #c62828;
+    position: relative;
+}
+
+.linha-meio span::before,
+.linha-meio span::after {
+    content: "";              /* Cria as linhas */
+    position: absolute;
+    top: 50%;
+    width: 1000px;
+    height: 2px;
+    background: #c62828;
+}
+
+.linha-meio span::before {
+    right: 100%;              /* Linha à esquerda */
+    margin-right: 15px;
+}
+
+.linha-meio span::after {
+    left: 100%;               /* Linha à direita */
+    margin-left: 15px;
+}
+
+.mulhome {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.dois {
+    background-color: #ffffff;
+    border: 2px solid #e74c3c;
+    border-radius: 15px;
+    padding: 20px;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.dois:hover {
+    transform: translateY(-5px);
+}
+
+.dois img {
+    width: 90px;
+    height: 100px;
+}
+
+.info h3 {
+    margin: 0 0 10px 0;
+    color: #e74c3c;
+}
+
+.info p {
+    margin: 0;
+    font-size: 25px;
+    color: #333;
+}
